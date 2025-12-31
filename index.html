@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>餐飲美食百科 - 首頁</title>
+    <style>
+        body { font-family: "PingFang TC", sans-serif; background: #f4f4f4; margin: 0; padding: 20px; text-align: center; }
+        h1 { color: #2c3e50; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; text-decoration: none; color: inherit; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card h2 { font-size: 1.2rem; padding: 15px; margin: 0; background: #fff; }
+        .reflection-link { display: block; margin-top: 50px; color: #e67e22; font-weight: bold; text-decoration: none; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <h1>🍴 餐飲美食深度導覽</h1>
+    <div class="grid">
+        <a href="coffee.html" class="card">
+            <img src="001.png" alt="精品咖啡">
+            <h2>1. 精品咖啡與法式甜點</h2>
+        </a>
+        <a href="japanese.html" class="card">
+            <img src="002.png" alt="日式料理">
+            <h2>2. 日式職人料理 (Kaiseki)</h2>
+        </a>
+        <a href="street.html" class="card">
+            <img src="003.png" alt="街頭小吃">
+            <h2>3. 在地街頭特色小吃</h2>
+        </a>
+        <a href="vegan.html" class="card">
+            <img src="004.png" alt="永續蔬食">
+            <h2>4. 未來植感永續蔬食</h2>
+        </a>
+    </div>
+    <a href="reflection.html" class="reflection-link">📝 點此查看：學習心得與總結</a>
+</body>
+</html>
